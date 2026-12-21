@@ -51,7 +51,7 @@ const moviesList = [
   {
   id: 8,
     name: "You",
-    url: "https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/styles/855/public/media/image/2019/01/MV5BMjM0MDA2NDEzNF5BMl5BanBnXkFtZTgwODYzNjg4NTM%40._V1_SY1000_CR0%2C0%2C666%2C1000_AL_.jpg?itok=6fYcv0rz"
+    url: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnHdIMUz96ZyLys_nMM1gkSx_XQnt1-mUm_FXA5T6ESROeSOqlrTHEGdM&s=10"
   },
   {
     id: 9,
